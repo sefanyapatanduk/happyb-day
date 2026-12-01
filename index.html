@@ -1,0 +1,1061 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Birthday Story for Viren William ♥</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--maroon:#390b18;
+--burgundy:#581525;
+--red:#8e263d;
+--cream:#f5e9dc;
+--rose:#c99aa2;
+--ink:#17090d;
+--muted:#d8bfc1
+}
+
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+
+body{
+background:var(--ink);
+color:var(--cream);
+font-family:'DM Sans',sans-serif;
+overflow-x:hidden
+}
+
+h1,h2,h3,.script{font-family:'Playfair Display',serif}
+
+section{padding:100px 8%;scroll-margin-top:65px}
+
+.tag{
+font-size:11px;
+letter-spacing:4px;
+text-transform:uppercase;
+color:var(--rose);
+margin-bottom:20px
+}
+
+.title{
+font-size:clamp(35px,5vw,56px);
+margin-bottom:18px
+}
+
+.desc{
+color:var(--muted);
+line-height:1.9;
+max-width:680px;
+margin:0 auto
+}
+
+.btn{
+display:inline-block;
+padding:14px 27px;
+border:1px solid var(--rose);
+border-radius:40px;
+background:var(--red);
+color:var(--cream);
+font:inherit;
+cursor:pointer;
+text-decoration:none;
+transition:.3s
+}
+
+.btn:hover{
+background:var(--cream);
+color:var(--maroon);
+transform:translateY(-3px)
+}
+
+nav{
+position:fixed;
+z-index:1000;
+top:0;
+left:0;
+width:100%;
+padding:17px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#17090de8;
+backdrop-filter:blur(12px)
+}
+
+.logo{
+font:23px 'Playfair Display',serif;
+color:var(--rose)
+}
+
+nav .links{display:flex;gap:20px}
+
+nav a{
+font-size:12px;
+color:var(--cream);
+text-decoration:none
+}
+
+nav a:hover{color:var(--rose)}
+
+#countdown{
+min-height:100vh;
+display:grid;
+place-items:center;
+text-align:center;
+background:
+radial-gradient(circle at 20% 20%,#6b1c30,transparent 40%),
+radial-gradient(circle at 80% 80%,#581525,transparent 45%),
+var(--ink)
+}
+
+.count-wrap{max-width:850px}
+
+.count-wrap h1{
+font-size:clamp(48px,8vw,85px);
+line-height:1.1;
+margin:24px 0
+}
+
+.count-wrap h1 em,.opening h1 em{color:var(--rose)}
+
+.heart{
+font-size:40px;
+color:var(--rose);
+animation:pulse 1.5s infinite
+}
+
+.timer{
+display:flex;
+justify-content:center;
+gap:14px;
+flex-wrap:wrap;
+margin:38px 0
+}
+
+.time{
+min-width:105px;
+padding:22px 15px;
+background:#ffffff0d;
+border:1px solid #ffffff25;
+border-radius:14px
+}
+
+.time strong{
+display:block;
+font:40px 'Playfair Display',serif
+}
+
+.time small{
+display:block;
+margin-top:7px;
+color:var(--rose);
+letter-spacing:3px;
+font-size:10px
+}
+
+#birthday-reveal{
+display:none;
+font:clamp(30px,5vw,50px) 'Playfair Display',serif;
+margin:30px 0;
+animation:appear 1s
+}
+
+.opening{
+min-height:100vh;
+display:grid;
+place-items:center;
+text-align:center;
+background:radial-gradient(circle at center,#76223a,#17090d)
+}
+
+.opening h1{
+font-size:clamp(55px,9vw,100px);
+line-height:1.08;
+margin:25px 0
+}
+
+.opening p{
+color:var(--muted);
+line-height:1.9;
+margin-bottom:28px
+}
+
+#intro{
+background:var(--cream);
+color:var(--maroon);
+text-align:center
+}
+
+#intro .tag,#intro .desc{color:#76535a}
+
+.special-photo{
+max-width:360px;
+margin:38px auto 0;
+background:var(--cream);
+padding:12px 12px 22px;
+box-shadow:0 15px 35px #0005;
+transform:rotate(-2deg);
+color:var(--burgundy)
+}
+
+.special-photo img{
+display:block;
+width:100%;
+height:300px;
+object-fit:cover
+}
+
+.special-photo figcaption{
+font:italic 16px 'Playfair Display',serif;
+text-align:center;
+padding-top:14px
+}
+
+#birthday{
+background:var(--maroon);
+text-align:center
+}
+
+.letter{
+max-width:760px;
+margin:35px auto 0;
+padding:42px;
+background:var(--cream);
+color:#69424b;
+text-align:left;
+border-radius:4px;
+line-height:2;
+box-shadow:0 20px 60px #0004
+}
+
+.letter strong{color:var(--red)}
+
+.letter-photo{
+width:min(230px,100%);
+display:block;
+margin:28px auto 0;
+padding:8px 8px 18px;
+background:white;
+transform:rotate(2deg);
+box-shadow:0 8px 25px #0003
+}
+
+.letter-photo img{
+width:100%;
+height:190px;
+object-fit:cover;
+display:block
+}
+
+.letter-photo figcaption{
+text-align:center;
+color:var(--burgundy);
+font:italic 14px 'Playfair Display',serif;
+padding-top:10px
+}
+
+#gallery{
+background:#211015;
+text-align:center
+}
+
+/* ALBUM FOTO 3 KOLOM */
+.photo-grid{
+max-width:1050px;
+margin:55px auto 0;
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:38px 28px
+}
+
+.polaroid{
+background:var(--cream);
+padding:11px 11px 23px;
+color:var(--burgundy);
+box-shadow:0 15px 35px #0006;
+transform:rotate(-3deg);
+transition:.35s;
+cursor:pointer;
+min-width:0
+}
+
+.polaroid:nth-child(even){transform:rotate(3deg)}
+
+.polaroid:hover{
+transform:rotate(0) scale(1.05);
+z-index:2
+}
+
+.polaroid img{
+width:100%;
+height:235px;
+object-fit:cover;
+display:block
+}
+
+.polaroid p{
+font:italic 15px 'Playfair Display',serif;
+padding-top:15px
+}
+
+#video{
+background:var(--burgundy);
+text-align:center
+}
+
+.feature-video{
+max-width:800px;
+margin:40px auto 0;
+border:7px solid var(--cream);
+box-shadow:0 20px 50px #0005
+}
+
+video{
+display:block;
+width:100%;
+background:#000
+}
+
+#video-album{
+background:#211015;
+text-align:center
+}
+
+.video-grid{
+max-width:1050px;
+margin:45px auto 0;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px
+}
+
+.video-card{
+background:#ffffff0c;
+border:1px solid #ffffff20;
+padding:10px;
+border-radius:12px
+}
+
+.video-card video{
+border-radius:7px;
+aspect-ratio:4/3;
+object-fit:cover
+}
+
+.video-card p{
+padding:13px 5px 5px;
+color:var(--rose);
+font:italic 16px 'Playfair Display',serif
+}
+
+#journey{
+background:var(--cream);
+color:var(--maroon);
+text-align:center
+}
+
+#journey .tag{color:var(--red)}
+
+.timeline{
+max-width:650px;
+margin:55px auto 0;
+border-left:2px solid var(--red);
+padding-left:35px;
+text-align:left
+}
+
+.timeline-item{
+position:relative;
+margin-bottom:40px
+}
+
+.timeline-item:before{
+content:"♥";
+position:absolute;
+left:-47px;
+top:0;
+color:var(--red);
+font-size:21px
+}
+
+.timeline-item h3{
+color:var(--red);
+font-size:24px;
+margin-bottom:10px
+}
+
+.timeline-item p{
+color:#76535a;
+line-height:1.8
+}
+
+#little{
+background:var(--maroon);
+text-align:center
+}
+
+.little-grid{
+max-width:950px;
+margin:45px auto 0;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px
+}
+
+.little-card{
+padding:30px 20px;
+background:#ffffff0c;
+border:1px solid #ffffff20;
+border-radius:14px
+}
+
+.little-card .icon{
+font-size:30px;
+color:var(--rose);
+margin-bottom:15px
+}
+
+.little-card p{
+font-size:13px;
+color:var(--muted);
+line-height:1.8;
+margin-top:10px
+}
+
+#loveletter{
+background:var(--cream);
+color:var(--maroon);
+text-align:center
+}
+
+#loveletter .tag{color:var(--red)}
+
+.envelope{
+width:175px;
+height:120px;
+margin:40px auto 18px;
+display:grid;
+place-items:center;
+background:var(--burgundy);
+border-radius:9px;
+font-size:52px;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 15px 35px #0003
+}
+
+.envelope:hover{
+transform:translateY(-7px) rotate(-4deg)
+}
+
+#hidden-letter{
+display:none;
+max-width:650px;
+margin:30px auto;
+padding:35px;
+background:white;
+color:#69424b;
+line-height:2;
+border-radius:8px;
+animation:appear .8s
+}
+
+#surprise{
+min-height:75vh;
+text-align:center;
+background:radial-gradient(circle at center,#76223a,#17090d)
+}
+
+#surprise-message{
+display:none;
+max-width:650px;
+margin:35px auto;
+font:clamp(22px,3vw,29px)/1.8 'Playfair Display',serif;
+animation:appear 1s
+}
+
+#closing{
+min-height:70vh;
+display:grid;
+place-items:center;
+text-align:center;
+background:var(--ink)
+}
+
+#closing h2{
+font-size:clamp(40px,7vw,65px);
+margin:22px 0
+}
+
+#closing p{
+color:var(--muted);
+line-height:2
+}
+
+#closing span{color:var(--rose)}
+
+footer{
+padding:28px;
+text-align:center;
+background:var(--ink);
+color:var(--rose);
+font-size:12px
+}
+
+#musicButton{
+position:fixed;
+right:22px;
+bottom:22px;
+z-index:1100;
+padding:13px 20px;
+border:1px solid var(--rose);
+border-radius:40px;
+background:var(--red);
+color:var(--cream);
+cursor:pointer;
+box-shadow:0 5px 20px #0005;
+font:inherit
+}
+
+#musicButton:hover{
+background:var(--cream);
+color:var(--maroon)
+}
+
+#photoViewer{
+display:none;
+position:fixed;
+inset:0;
+z-index:2000;
+background:#000e;
+justify-content:center;
+align-items:center;
+padding:20px
+}
+
+#photoViewer img{
+max-width:90%;
+max-height:85vh;
+border:8px solid var(--cream);
+object-fit:contain
+}
+
+#photoViewer span{
+position:absolute;
+top:20px;
+right:30px;
+font-size:42px;
+cursor:pointer
+}
+
+.floating-heart{
+position:fixed;
+bottom:-30px;
+color:var(--rose);
+pointer-events:none;
+z-index:3000;
+animation:floatUp 6s linear forwards
+}
+
+@keyframes pulse{
+50%{transform:scale(1.2)}
+}
+
+@keyframes appear{
+from{opacity:0;transform:translateY(18px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes floatUp{
+to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+/* TAMPILAN HP: ALBUM FOTO TETAP 3 KOLOM */
+@media(max-width:760px){
+section{padding:85px 7%}
+nav{padding:15px 6%}
+nav .links{gap:10px}
+nav a{font-size:10px}
+
+.photo-grid{
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:22px 12px
+}
+
+.polaroid img{height:130px}
+
+.video-grid,.little-grid{grid-template-columns:1fr}
+
+.letter{padding:27px}
+
+.time{
+min-width:72px;
+padding:16px 9px
+}
+
+.time strong{font-size:30px}
+
+#musicButton{
+right:12px;
+bottom:12px
+}
+}
+
+@media(max-width:420px){
+nav .links a:nth-child(2),
+nav .links a:nth-child(3){display:none}
+
+.photo-grid{
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:18px 8px
+}
+
+.polaroid{padding:7px 7px 14px}
+
+.polaroid img{height:105px}
+
+.polaroid p{font-size:10px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">V & ♡</div>
+<div class="links">
+<a href="#opening">Home</a>
+<a href="#gallery">Album</a>
+<a href="#video-album">Videos</a>
+<a href="#loveletter">Letter</a>
+</div>
+</nav>
+
+<!-- COUNTDOWN -->
+<section id="countdown">
+<div class="count-wrap">
+<p class="tag">A special day is coming</p>
+<div class="heart">♥</div>
+<h1>Counting Down<br>To <em>Your Day.</em></h1>
+<p class="desc">Someone special is turning a year older.<br>This little surprise is made just for you.</p>
+
+<div class="timer" id="timer">
+<div class="time"><strong id="days">00</strong><small>DAYS</small></div>
+<div class="time"><strong id="hours">00</strong><small>HOURS</small></div>
+<div class="time"><strong id="minutes">00</strong><small>MINUTES</small></div>
+<div class="time"><strong id="seconds">00</strong><small>SECONDS</small></div>
+</div>
+
+<div id="birthday-reveal">
+HAPPY BIRTHDAY, SAYANGKU! ♥
+<p style="font-size:16px;margin-top:18px">Today is your day, Ndut. I hope all your wishes come true.</p>
+</div>
+
+<p class="tag">DECEMBER 02, 2026 · WITA</p>
+<a class="btn" href="#opening">Enter Your Surprise ♡</a>
+</div>
+</section>
+
+<!-- OPENING -->
+<section id="opening" class="opening">
+<div>
+<div class="heart">♥</div>
+<p class="tag">Made with love, just for you</p>
+<h1>Happy Birthday,<br><em>Sayang!.</em></h1>
+<p>Today is all about you.<br>I made something special just for you.</p>
+<a class="btn" href="#intro">Start Our Story ♡</a>
+</div>
+</section>
+
+<!-- INTRO -->
+<section id="intro">
+<p class="tag">A little introduction</p>
+<h2 class="title">To My Favorite Person</h2>
+
+<p class="desc">
+Hai Sayangkuuu! Hari ini jadi hari yang spesial ya buat kamu. Selamat bertambah usia sayang.
+<br><br>
+Aku sengaja buat website ini khusus untuk kamu (karna aku udah pintar). Di dalamnya ada foto, video, cerita, dan beberapa hal yang aku mau sampaikan.
+<br><br>
+Enjoy ya sayang. Semuanya dibuat dengan sepenuh hati (dan pengorbanan waktu nugas, hehe). This one is especially for you. ♥
+</p>
+
+<figure class="special-photo">
+<img src="media/foto1.jpg" alt="Foto spesial pertama">
+<figcaption>A little moment with you ♡</figcaption>
+</figure>
+</section>
+
+<!-- UCAPAN ULANG TAHUN -->
+<section id="birthday" style="text-align:center">
+<p class="tag">A birthday wish</p>
+<h2 class="title">Happy Birthday, Sayangku Cintaku!</h2>
+
+<div class="letter">
+Dear Viren Willian (Gode),<br><br>
+
+Selamat ulang ya sayangku cintaku.<br><br>
+
+Semoga kamu selalu di kelilingi hal" baik. Semoga kamu selalu diberikan kesehatan, kebahagiaan, kekuatan, umur panjang dan keberanian untuk menghadapi segala hal dalam hidup.<br><br>
+
+Semoga apapun impian kamu kedepannya dan apa yang lagi kamu perjuangkan, satu per satu bisa menjadi kenyataan. Nikmati setiap prosesnya dan tetap percaya pada Tuhan dan dirimu sendiri.<br><br>
+
+Terima kasih sudah menjadi bagian dari kehidupan aku.<br><br>
+
+<strong>With all my love,</strong><br>
+Your favorite person (Anya canci). ♥
+
+<figure class="letter-photo">
+<img src="media/foto2.jpeg" alt="Foto untuk ucapan ulang tahun">
+<figcaption>One of my favorite memories</figcaption>
+</figure>
+</div>
+</section>
+
+<!-- ALBUM FOTO -->
+<section id="gallery">
+<p class="tag">Chapter 01 · Photo album</p>
+<h2 class="title">Our Little Memories</h2>
+<p class="desc">Nine little pieces of our story, kept in one place.</p>
+
+<div class="photo-grid">
+
+<div class="polaroid" onclick="showPhoto('media/foto4.jpeg')">
+<img src="media/foto4.jpeg" alt="Kenangan 1">
+<p>A beautiful beach date ♡</p>
+</div>
+
+<div class="polaroid" onclick="showPhoto('media/foto5.jpeg')">
+<img src="media/foto5.jpeg" alt="Kenangan 2">
+<p>Malino date (banya huruharany)</p>
+</div>
+
+<div class="polaroid" onclick="showPhoto('media/foto6.jpeg')">
+<img src="media/foto6.jpeg" alt="Kenangan 3">
+<p>Ni masi malu"</p>
+</div>
+
+<div class="polaroid" onclick="showPhoto('media/foto7.jpeg')">
+<img src="media/foto7.jpeg" alt="Kenangan 4">
+<p>My birthday (kangen)</p>
+</div>
+
+<div class="polaroid" onclick="showPhoto('media/foto8.jpeg')">
+<img src="media/foto8.jpeg" alt="Kenangan 5">
+<p>Ramen date</p>
+</div>
+
+<div class="polaroid" onclick="showPhoto('media/foto9.jpeg')">
+<img src="media/foto9.jpeg" alt="Kenangan 6">
+<p>First Pic w/ Digcam</p>
+</div>
+
+<div class="polaroid" onclick="showPhoto('media/foto10.jpeg')">
+<img src="media/foto10.jpeg" alt="Kenangan 7">
+<p>Fav(karna tiba" couple)</p>
+</div>
+
+<div class="polaroid" onclick="showPhoto('media/foto11.jpeg')">
+<img src="media/foto11.jpeg" alt="Kenangan 8">
+<p>Muka tengil</p>
+</div>
+
+<div class="polaroid" onclick="showPhoto('media/foto12.jpeg')">
+<img src="media/foto12.jpeg" alt="Kenangan 9">
+<p>Our first touring ♥</p>
+</div>
+
+</div>
+</section>
+
+<div id="photoViewer" onclick="closePhoto()">
+<span>&times;</span>
+<img id="largePhoto" src="" alt="Foto kenangan">
+</div>
+
+<!-- VIDEO KHUSUS DATE ULANG TAHUN TAHUN LALU -->
+<section id="video" style="text-align:center">
+<p class="tag">Chapter 02 · A special memory</p>
+<h2 class="title">Our Birthday Date, Last Year</h2>
+
+<p class="desc">
+Do you remember this day?
+<br><br>
+Tahun lalu, kita rayain hari spesial kamu sama-sama. Ada momen sederhana yang mungkin terlihat biasa, tetapi selalu punya tempat tersendiri di ingatan aku. First time pakai baju couple, lihat sunset, pulangnya makan ramen terus tiktokan di parkiran hehe.
+<br><br>
+This video is a little reminder of that beautiful day. A memory I will always keep close to my heart. ♥
+</p>
+
+<div class="feature-video">
+<video controls playsinline preload="metadata">
+<source src="media/vidio1.mp4" type="video/mp4">
+Browser kamu tidak mendukung video.
+</video>
+</div>
+
+<p style="font:italic 18px 'Playfair Display',serif;color:var(--rose);margin-top:25px">
+One birthday, one beautiful memory, and us. ♥
+</p>
+</section>
+
+<!-- ALBUM VIDEO LAINNYA -->
+<section id="video-album">
+<p class="tag">Chapter 03 · Video memories</p>
+<h2 class="title">More Moments Together</h2>
+<p class="desc">A few more memories I want to keep.</p>
+
+<div class="video-grid">
+
+<div class="video-card">
+<video controls playsinline preload="metadata">
+<source src="media/vidio2.mp4" type="video/mp4">
+</video>
+<p>My fav photo booth</p>
+</div>
+
+<div class="video-card">
+<video controls playsinline preload="metadata">
+<source src="media/vidio3.mp4" type="video/mp4">
+</video>
+<p>'Kiss me'</p>
+</div>
+
+<div class="video-card">
+<video controls playsinline preload="metadata">
+<source src="media/vidio4.mp4" type="video/mp4">
+</video>
+<p>Your first flower(made by me)</p>
+</div>
+
+</div>
+</section>
+
+<!-- TIMELINE -->
+<section id="journey">
+<p class="tag">Chapter 04</p>
+<h2 class="title">Our Little Journey</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>The Beginning</h3>
+<p>Semuanya dimulai dari sebuah ketidaksengajaan, tapi ternyata jadi awal dari banyak cerita.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Getting Closer</h3>
+<p>Kita mulai mengenal satu sama lain (19 januari 2025), first date yang sedikit kaku, movie date, banua date, berbagai date dan cerita lainya, susah senang sama-sama, hari-hari berat yang banyak dilewati, dan berbagai hal kecil sampai hal besar lainya.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Our Memories</h3>
+<p>Ada banyak momen yang akhirnya menjadi kenangan berharga. Tidak semuanya sempurna, tetapi semuanya punya cerita.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Another Chapter</h3>
+<p>Hari ini adalah awal dari satu tahun baru dalam hidupmu. Semoga ada semakin banyak hal baik yang menantimu.</p>
+</div>
+
+</div>
+</section>
+
+<!-- THINGS I LOVE ABOUT YOU -->
+<section id="little" style="text-align:center">
+<p class="tag">Chapter 05</p>
+<h2 class="title">Things I Love About You</h2>
+
+<div class="little-grid">
+
+<div class="little-card">
+<div class="icon">♥</div>
+<h3>Your Smile (Tengil)</h3>
+<p>Salah satu hal sederhana yang selalu buat aku lebih semangat.</p>
+</div>
+
+<div class="little-card">
+<div class="icon">✦</div>
+<h3>Your Presence</h3>
+<p>Kehadiran kamu yang jadi bagian dari banyak cerita dan hal baru yang selalu aku ingat.</p>
+</div>
+
+<div class="little-card">
+<div class="icon">☾</div>
+<h3>Your Dreams</h3>
+<p>Aku berharap kamu selalu punya semangat untuk mengejar semua yang kamu impikan, semua tujuan kamu, tujuan aku dan tujuan kita.</p>
+</div>
+
+</div>
+
+<figure class="special-photo">
+<img src="media/foto3.jpeg" alt="Foto spesial ketiga">
+<figcaption>One more memory to keep ♥</figcaption>
+</figure>
+</section>
+
+<!-- SURAT -->
+<section id="loveletter" style="text-align:center">
+<p class="tag">Chapter 06</p>
+<h2 class="title">A Letter Just for You</h2>
+<p>There is something I want you to read.</p>
+
+<div class="envelope" onclick="openLetter()">💌</div>
+
+<p style="font-size:12px;color:#927078">
+Click the envelope to open your letter.
+</p>
+
+<div id="hidden-letter">
+<h3 style="font-size:27px;margin-bottom:18px">Dear Godee ♡</h3>
+
+Aku mungkin udah sering sampaikan hal-hal yang aku harapkan untuk kamu.
+<br><br>
+Tapi aku mau kamu tahu kalau kamu pantas mendapatkan hal-hal baik dalam hidup kamu. Jangan terlalu keras pada dirimu sendiri (dan aku). Istirahat yang cukup, nikmati hidup, dan hargai setiap proses yang sedang kamu jalani.
+<br><br>
+Semoga di usia yang baru ini, kamu semakin bahagia, semakin dewasa dalam pikiran perbuatan dan perkataan, lebih menghargai setiap hal kecil tentang aku, semakin peduli dan sayang sama aku, semakin sukses dan semakin taat akan Tuhan.
+<br><br>
+I am always wishing you the best.
+<br><br>
+<strong>Happy Birthday, Sayang♥</strong>
+</div>
+</section>
+
+<!-- KEJUTAN -->
+<section id="surprise">
+<p class="tag">The last surprise</p>
+<h2 class="title">One More Thing...</h2>
+<p class="desc">Before you leave, I have one last message for you.</p>
+<br><br>
+
+<button class="btn" onclick="showSurprise()">Click for a Surprise ♥</button>
+
+<div id="surprise-message">
+You are one of the beautiful chapters in my life.
+<br><br>
+May life be gentle with you.
+<br><br>
+I hope this new chapter brings you endless happiness.
+<br><br>
+Happy Birthday, Cintaku!
+<br>
+♥ ♥ ♥
+</div>
+</section>
+
+<!-- PENUTUP -->
+<section id="closing">
+<div>
+<p class="tag">Until the next chapter</p>
+<h2>Always Remember...</h2>
+
+<p>
+You deserve all the happiness this world has to offer.
+<br><br>
+Thank you for being you.
+<br><br>
+<span>Happy Birthday, My one and only♥</span>
+</p>
+
+<div class="heart" style="margin-top:25px">♥</div>
+</div>
+</section>
+
+<footer>
+Made with love, Anya♥
+<br><br>
+December 02, 2026
+</footer>
+
+<!-- MUSIK -->
+<audio id="backgroundMusic" loop preload="none">
+<source src="media/musik.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" onclick="toggleMusic()">♫ Play Music</button>
+
+<script>
+const birthdayDate = new Date("2026-12-02T00:00:00+08:00").getTime();
+
+function updateCountdown(){
+const distance = birthdayDate - Date.now();
+
+if(distance <= 0){
+document.getElementById("timer").style.display="none";
+document.getElementById("birthday-reveal").style.display="block";
+return;
+}
+
+document.getElementById("days").textContent=Math.floor(distance/(1000*60*60*24));
+document.getElementById("hours").textContent=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+document.getElementById("minutes").textContent=Math.floor((distance%(1000*60*60))/(1000*60));
+document.getElementById("seconds").textContent=Math.floor((distance%(1000*60))/1000);
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+const music=document.getElementById("backgroundMusic");
+
+function toggleMusic(){
+const button=document.getElementById("musicButton");
+
+if(music.paused){
+music.play().then(()=>{
+button.textContent="♫ Pause Music";
+}).catch(()=>{
+button.textContent="♫ Try Again";
+});
+}else{
+music.pause();
+button.textContent="♫ Play Music";
+}
+}
+
+function showPhoto(src){
+document.getElementById("largePhoto").src=src;
+document.getElementById("photoViewer").style.display="flex";
+}
+
+function closePhoto(){
+document.getElementById("photoViewer").style.display="none";
+}
+
+function openLetter(){
+const letter=document.getElementById("hidden-letter");
+letter.style.display=letter.style.display==="block"?"none":"block";
+}
+
+function showSurprise(){
+document.getElementById("surprise-message").style.display="block";
+document.getElementById("surprise-message").scrollIntoView({
+behavior:"smooth",
+block:"center"
+});
+createHearts();
+}
+
+function createHearts(){
+for(let i=0;i<25;i++){
+const heart=document.createElement("div");
+
+heart.className="floating-heart";
+heart.textContent=["♥","♡","✦"][Math.floor(Math.random()*3)];
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(15+Math.random()*20)+"px";
+heart.style.animationDuration=(4+Math.random()*4)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>heart.remove(),8000);
+}
+}
+</script>
+
+</body>
+</html>
+
